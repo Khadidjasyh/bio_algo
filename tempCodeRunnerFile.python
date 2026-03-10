@@ -1,0 +1,8 @@
+def TabFact(S):
+    n = len(S)
+    T = []
+    for L in range(n, 0, -1):
+        for i in range(n - L + 1):
+            T.append(S[i : i + L])
+    return T
+
